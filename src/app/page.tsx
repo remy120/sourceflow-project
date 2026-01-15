@@ -6,6 +6,7 @@ import Header from "@/src/components/Home/Header/Header";
 import Footer from "@/src/components/Home/Footer/Footer";
 import HeroSection from "@/src/components/Home/HeroSection/HeroSection";
 import LatestJobsSection from "@/src/components/Home/LatestJobsSection/LatestJobsSection";
+import Geolocation from "@/src/components/Home/Geolocation/Geolocation";
 
 export default function Home() {
   return (
@@ -24,6 +25,8 @@ export default function Home() {
 
       {/* Footer */}
       <Footer />
+
+      <Geolocation />
     </div>
   );
 }
